@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>FACrecicla - Clasificación de Residuos</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://cdn.jsdelivr.net/npm/@tensorflow/tfjs@4.10.0/dist/tf.min.js"></script>
+</head>
+<body>
+    <header>
+        <h1>FACrecicla</h1>
+        <p>Clasificación visual de residuos: Plástico o No Plástico.</p>
+    </header>
+
+    <main>
+        <div class="camera-container">
+            <video id="video-feed" autoplay playsinline muted></video>
+            <canvas id="canvas-capture" style="display: none;"></canvas>
+            <p id="camera-status">Cargando cámara...</p>
+        </div>
+
+        <button id="capture-btn" disabled>Capturar y Clasificar</button>
+
+        <div id="result-area" class="message">
+            <p>Apunta la cámara a un residuo y presiona el botón.</p>
+        </div>
+    </main>
+    
+    <section id="admin-section">
+        <button id="admin-access-btn" onclick="showAdminReport()">Ver Reporte de Administración</button>
+        <div id="admin-report-area">
+            </div>
+    </section>
+
+    <script src="script.js"></script>
+</body>
+</html>
